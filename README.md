@@ -1,5 +1,7 @@
 # claude-code-notify
 
+Important note: vibecoded by Claude.
+
 Ubuntu desktop notification hook for the [Claude Code](https://claude.ai/code) VS Code extension.
 
 - **VS Code not focused** → critical (persistent) system notification + completion sound
